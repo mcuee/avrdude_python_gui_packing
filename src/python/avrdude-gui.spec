@@ -5,17 +5,17 @@ block_cipher = None
 a = Analysis(
     ['adgui.py'],  # Target the core GUI script as the direct native application launcher
     pathex=[
-        '../../build/src',  # Allows PyInstaller to resolve 'import swig_avrdude'
+        '../../bin/src',  # Allows PyInstaller to resolve 'import swig_avrdude'
         '.'                 # Resolves local sibling module imports inside src/python
     ],
     binaries=[
-        ('../../build/src/_swig_avrdude.pyd', '.'),
-        ('../../build/src/avrdude.exe', '.')
+        ('../../bin/src/_swig_avrdude.pyd', '.'),
+        ('../../bin/src/avrdude.exe', '.')
     ],
 	datas=[
-        ('../../build/src/swig_avrdude.py', '.'),
-        ('../../build/src/avrdude.conf', '.'),
-        ('../../build/src/windows.rc', '.'),
+        ('../../bin/src/swig_avrdude.py', '.'),
+        ('../../bin/src/avrdude.conf', '.'),
+        ('../../bin/src/windows.rc', '.'),
         
         # Explicitly target the current directory for the UI files
         ('./*.ui', '_internal'),
