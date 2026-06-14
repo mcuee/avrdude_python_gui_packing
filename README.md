@@ -4,8 +4,8 @@ pyinstaller for avrdude Python GUI
 Step to build the installer.
 
 1) Build avrdude from git repo using VS 2022 or VS 2026 under Windows 11 x64 or ARM64
-2) Collect the necessary files and replace the files in this git repo
-3) Create the Python Virtual environment with the name venv under the src/python directory, add PySide6 and Pyinstaller using pip
+2) Collect the necessary files and replace the files in the `build/src` directory
+3) Create the Python Virtual environment with the name venv under the `src/python` directory, add PySide6 and Pyinstaller using pip.
 4) Activate the venv virtual environment
 5) Use Pyinstaller to geenerate the packaged avrdude Python GUI for Windows
 6) Use Inno Setup or NSIS to create the installer
